@@ -15,31 +15,6 @@
   <h3>🍓 <b>Interested in Research Collaborations (check out my website and reach out by <a href="soran.gdr.cs@gmail.com" target="_blank" style="margin: 0 8px; text-decoration: none; color: #0077B5;">email</a>).</b></h3>
 </div>
 
-<h4>Selected Software</h4>
-
-<table>
-  <thead>
-    <tr>
-      <th>Project <img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"></th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>🍓 <b><a href="https://github.com/soran-ghaderi/torchebm" target="_blank">TorchEBM<br><img alt="Pytorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"></a></b></td>
-      <td>PyTorch library for energy-based models, diffusion, flow-matching, and Schrödinger-bridges; <b><a href="https://soran-ghaderi.github.io/torchebm/" target="_blank">Official Website</a></b></b></td>
-    </tr>
-    <tr>
-      <td>🐆 <b><a href="https://github.com/soran-ghaderi/worldkernels" target="_blank">WorldKernels<br><img alt="Pytorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"></a></b></td>
-      <td>High-throughput world model inference engine.</td>
-    </tr>
-      <tr>
-      <td>🍒 <b><a href="https://github.com/soran-ghaderi/cuRBLAS" target="_blank">cuRBLAS<br><img alt="CUDA2" src="https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green"></a></b></td>
-      <td>CUDA-accelerated randomized BLAS (RBLAS) algorithms & routines.</td>
-    </tr>
-
-</table>
-
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=soran-ghaderi&theme=solarized_dark" alt="Profile Summary">
 </p>
